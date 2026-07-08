@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumière Beauty Clinic — Estética y bienestar en Guatemala</title>
+  <meta name="description" content="Clínica de estética y bienestar en Guatemala. Faciales clínicos, depilación láser y reducción de medidas. Sedes en Xela, Huehuetenango y Guatemala. Agenda tu valoración.">
+  <meta property="og:title" content="Lumière Beauty Clinic — Realza tu belleza natural">
+  <meta property="og:description" content="Faciales clínicos, depilación láser y tratamientos corporales con tecnología de grado médico. Xela · Huehuetenango · Guatemala.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_GT">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>✨</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --marfil: #F8F2E6;
+      --tarjeta: #FFFDF8;
+      --blanco: #FFFEFB;
+      --oro-suave: #F5E8CB;
+      --oro-medio: #EFDDB4;
+      --tinta: #2A241A;
+      --suave: #756B58;
+      --linea: #EADFC8;
+      --dorado: #C79A3C;
+      --dorado-profundo: #9E7521;
+      --serif: 'Cormorant Garamond', serif;
+      --sans: 'Jost', sans-serif;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--sans);
+      font-weight: 300;
+      background: var(--marfil);
+      color: var(--tinta);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { max-width: 100%; display: block; }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+    }
+
+    /* ---------- Utilidades tipográficas ---------- */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: .75rem;
+      font-size: .78rem;
+      letter-spacing: .28em;
+      text-transform: uppercase;
+      color: var(--dorado-profundo);
+      font-weight: 400;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 2.2rem;
+      height: 1px;
+      background: var(--dorado);
+    }
+
+    h1, h2, h3 {
+      font-family: var(--serif);
+      font-weight: 500;
+      line-height: 1.15;
+      color: var(--tinta);
+    }
+
+    h2 {
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      margin: .9rem 0 1rem;
+    }
+
+    h2 em, h1 em {
+      font-style: italic;
+      color: var(--dorado-profundo);
+    }
+
+    .lead {
+      color: var(--suave);
+      max-width: 46ch;
+    }
+
+    section { padding: 5.5rem 0; }
+
+    /* Fondos intercalados: blanco ↔ dorado (translúcidos para dejar ver el video) */
+    .seccion-blanca { background: rgba(255, 254, 251, .72); }
+    .seccion-dorada {
+      background: linear-gradient(180deg, rgba(245, 232, 203, .70) 0%, rgba(239, 221, 180, .70) 100%);
+    }
+
+    .section-head { margin-bottom: 3rem; }
+    .section-head.center { text-align: center; }
+    .section-head.center .eyebrow::before { display: none; }
+    .section-head.center .lead { margin: 0 auto; }
+
+    /* ---------- Botones ---------- */
+    .btn {
+      display: inline-block;
+      font-family: var(--sans);
+      font-size: .85rem;
+      font-weight: 400;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      padding: 1rem 2.2rem;
+      border: 1px solid var(--tinta);
+      background: var(--tinta);
+      color: var(--marfil);
+      cursor: pointer;
+      transition: all .3s ease;
+    }
+    .btn:hover {
+      background: var(--dorado-profundo);
+      border-color: var(--dorado-profundo);
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--tinta);
+    }
+    .btn-outline:hover {
+      background: var(--tinta);
+      color: var(--marfil);
+    }
+    .btn-gold {
+      background: var(--dorado);
+      border-color: var(--dorado);
+      color: #fff;
+    }
+    .btn-gold:hover {
+      background: var(--dorado-profundo);
+      border-color: var(--dorado-profundo);
+    }
+
+    /* ---------- Header ---------- */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(248, 242, 230, .92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--linea);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.1rem 0;
+    }
+    .logo { display: inline-flex; align-items: center; }
+    .logo svg { height: 52px; width: auto; display: block; }
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+      align-items: center;
+    }
+    .nav-links a {
+      font-size: .82rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      font-weight: 400;
+      color: var(--suave);
+      transition: color .25s;
+    }
+    .nav-links a:hover { color: var(--dorado-profundo); }
+    .nav-links .nav-cta {
+      border: 1px solid var(--dorado);
+      color: var(--dorado-profundo);
+      padding: .55rem 1.3rem;
+      transition: all .25s;
+    }
+    .nav-links .nav-cta:hover {
+      background: var(--dorado);
+      color: #fff;
+    }
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      flex-direction: column;
+      gap: 5px;
+      padding: .4rem;
+    }
+    .nav-toggle span {
+      width: 24px;
+      height: 1.5px;
+      background: var(--tinta);
+      transition: all .3s;
+    }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      padding: 7rem 0 6rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      background: transparent;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: -180px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 720px;
+      height: 720px;
+      background: radial-gradient(circle, rgba(199,154,60,.22) 0%, transparent 65%);
+      pointer-events: none;
+      z-index: 1;
+    }
+    .hero-video {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -2;
+    }
+    .velo-fondo {
+      position: fixed;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(248, 242, 230, .68) 0%, rgba(246, 235, 210, .58) 55%, rgba(245, 232, 203, .68) 100%);
+      z-index: -1;
+      pointer-events: none;
+    }
+    .hero .container { position: relative; z-index: 2; }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-video { display: none; }
+      .velo-fondo { background: var(--marfil); }
+    }
+    .hero .eyebrow { justify-content: center; }
+    .hero .eyebrow::before { display: none; }
+    .hero h1 {
+      font-size: clamp(2.8rem, 7vw, 4.8rem);
+      margin: 1.2rem auto 1.4rem;
+      max-width: 16ch;
+    }
+    .hero p {
+      color: var(--suave);
+      max-width: 52ch;
+      margin: 0 auto 2.4rem;
+      font-size: 1.05rem;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .hero-meta {
+      margin-top: 3.5rem;
+      display: flex;
+      justify-content: center;
+      gap: 2.5rem;
+      flex-wrap: wrap;
+      font-size: .82rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--suave);
+    }
+    .hero-meta span::before {
+      content: "◆";
+      font-size: .5rem;
+      color: var(--dorado);
+      margin-right: .7rem;
+      vertical-align: 2px;
+    }
+
+    /* ---------- Servicios ---------- */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+    .card {
+      background: var(--marfil);
+      border: 1px solid var(--linea);
+      padding: 2.5rem 2.2rem;
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: var(--dorado);
+      box-shadow: 0 20px 45px -25px rgba(158, 117, 33, .35);
+    }
+    .card .num {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 1.1rem;
+      color: var(--dorado);
+      display: block;
+      margin-bottom: 1.2rem;
+    }
+    .card h3 {
+      font-size: 1.55rem;
+      margin-bottom: .8rem;
+    }
+    .card p {
+      color: var(--suave);
+      font-size: .95rem;
+      margin-bottom: 1.5rem;
+    }
+    .card .precio {
+      font-size: .8rem;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--dorado-profundo);
+      font-weight: 400;
+      border-top: 1px solid var(--linea);
+      padding-top: 1.2rem;
+      display: block;
+    }
+
+    /* ---------- Clínica / Sobre ---------- */
+    .sobre {
+      background: linear-gradient(180deg, rgba(245, 232, 203, .70) 0%, rgba(239, 221, 180, .70) 100%);
+    }
+    .sobre-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .sobre-texto p + p { margin-top: 1rem; }
+    .sobre-texto p { color: var(--suave); }
+    .stats {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.2rem;
+    }
+    .stat {
+      border: 1px solid rgba(199, 154, 60, .35);
+      background: var(--tarjeta);
+      padding: 1.6rem 2rem;
+      display: flex;
+      align-items: baseline;
+      gap: 1.4rem;
+    }
+    .stat strong {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: 2.4rem;
+      color: var(--dorado-profundo);
+      min-width: 5.5rem;
+    }
+    .stat span {
+      color: var(--suave);
+      font-size: .92rem;
+    }
+
+    /* ---------- Productos ---------- */
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.2rem;
+    }
+    .producto {
+      background: var(--marfil);
+      border: 1px solid var(--linea);
+      padding: 2.2rem 1.8rem;
+      text-align: center;
+      transition: border-color .3s, box-shadow .3s;
+    }
+    .producto:hover {
+      border-color: var(--dorado);
+      box-shadow: 0 16px 35px -22px rgba(158, 117, 33, .4);
+    }
+    .producto .paso {
+      font-size: .72rem;
+      letter-spacing: .26em;
+      text-transform: uppercase;
+      color: var(--dorado-profundo);
+      font-weight: 400;
+    }
+    .producto h3 {
+      font-size: 1.3rem;
+      margin: .9rem 0 .5rem;
+    }
+    .producto .ritual {
+      font-family: var(--serif);
+      font-style: italic;
+      color: var(--suave);
+      font-size: 1rem;
+    }
+    .producto .precio-prod {
+      display: inline-block;
+      margin-top: 1.3rem;
+      font-weight: 400;
+      font-size: .9rem;
+      letter-spacing: .1em;
+      color: var(--tinta);
+      border-bottom: 1px solid var(--dorado);
+      padding-bottom: .15rem;
+    }
+
+    /* ---------- Testimonios (fondo suave, deja ver el video) ---------- */
+    .testimonios {
+      background: linear-gradient(180deg, rgba(245, 232, 203, .55) 0%, rgba(239, 221, 180, .55) 100%);
+      color: var(--tinta);
+    }
+    .testi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+    .testi {
+      background: rgba(255, 253, 248, .85);
+      border: 1px solid rgba(199, 154, 60, .4);
+      padding: 2.4rem 2.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      backdrop-filter: blur(2px);
+    }
+    .testi .estrellas {
+      color: var(--dorado);
+      letter-spacing: .3em;
+      font-size: .85rem;
+    }
+    .testi blockquote {
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      font-style: italic;
+      line-height: 1.5;
+      flex: 1;
+      color: var(--tinta);
+    }
+    .testi cite {
+      font-style: normal;
+      font-size: .8rem;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--suave);
+    }
+    .testi cite b {
+      display: block;
+      font-weight: 400;
+      color: var(--tinta);
+      margin-bottom: .2rem;
+    }
+
+    /* ---------- Precios / Paquetes ---------- */
+    .plan {
+      background: var(--marfil);
+      border: 1px solid var(--linea);
+      padding: 2.8rem 2.4rem;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+    .plan.destacado {
+      background: linear-gradient(180deg, #FBF2DA 0%, #F7E9C4 100%);
+      border-color: var(--dorado);
+      box-shadow: 0 30px 60px -35px rgba(158, 117, 33, .5);
+    }
+    .plan .badge {
+      position: absolute;
+      top: -0.85rem;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--dorado);
+      color: #fff;
+      font-size: .68rem;
+      letter-spacing: .24em;
+      text-transform: uppercase;
+      font-weight: 400;
+      padding: .35rem 1.1rem;
+      white-space: nowrap;
+    }
+    .plan h3 { font-size: 1.6rem; }
+    .plan .plan-sub {
+      color: var(--suave);
+      font-size: .85rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      margin-top: .3rem;
+    }
+    .plan .plan-precio {
+      font-family: var(--serif);
+      font-size: 2.6rem;
+      font-weight: 500;
+      color: var(--dorado-profundo);
+      margin: 1.4rem 0;
+    }
+    .plan .plan-precio small {
+      font-family: var(--sans);
+      font-size: .85rem;
+      color: var(--suave);
+      letter-spacing: .08em;
+    }
+    .plan ul {
+      list-style: none;
+      margin-bottom: 2rem;
+      flex: 1;
+    }
+    .plan ul li {
+      padding: .55rem 0;
+      border-bottom: 1px solid var(--linea);
+      color: var(--suave);
+      font-size: .93rem;
+    }
+    .plan ul li::before {
+      content: "◆";
+      color: var(--dorado);
+      font-size: .5rem;
+      margin-right: .8rem;
+      vertical-align: 2px;
+    }
+    .plan .btn { text-align: center; }
+
+    /* ---------- Contacto ---------- */
+    .contacto {
+      background: linear-gradient(180deg, rgba(239, 221, 180, .70) 0%, rgba(245, 232, 203, .70) 100%);
+    }
+    .contacto-grid {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap: 4rem;
+      align-items: start;
+    }
+    .dato {
+      display: flex;
+      gap: 1.2rem;
+      padding: 1.3rem 0;
+      border-bottom: 1px solid rgba(158, 117, 33, .3);
+      align-items: baseline;
+    }
+    .dato .dato-label {
+      font-size: .75rem;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--dorado-profundo);
+      font-weight: 400;
+      min-width: 7rem;
+    }
+    .dato p { color: var(--suave); font-size: .95rem; }
+    .dato a { color: var(--tinta); border-bottom: 1px solid var(--dorado); }
+
+    form {
+      background: var(--tarjeta);
+      border: 1px solid rgba(199, 154, 60, .35);
+      box-shadow: 0 24px 50px -32px rgba(158, 117, 33, .45);
+      padding: 2.6rem;
+      display: grid;
+      gap: 1.4rem;
+    }
+    .campo label {
+      display: block;
+      font-size: .75rem;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--suave);
+      font-weight: 400;
+      margin-bottom: .5rem;
+    }
+    .campo input,
+    .campo select {
+      width: 100%;
+      font-family: var(--sans);
+      font-weight: 300;
+      font-size: 1rem;
+      color: var(--tinta);
+      background: var(--tarjeta);
+      border: 1px solid var(--linea);
+      padding: .9rem 1.1rem;
+      outline: none;
+      transition: border-color .25s;
+      appearance: none;
+      border-radius: 0;
+    }
+    .campo select {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%236E685C' stroke-width='1.5'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 1.1rem center;
+    }
+    .campo input:focus,
+    .campo select:focus { border-color: var(--dorado); }
+    .form-nota {
+      font-size: .82rem;
+      color: var(--suave);
+      text-align: center;
+    }
+
+    /* ---------- Sucursales ---------- */
+    .sede {
+      background: var(--marfil);
+      border: 1px solid var(--linea);
+      padding: 2.4rem 2.2rem;
+      display: flex;
+      flex-direction: column;
+      transition: border-color .3s, box-shadow .3s;
+    }
+    .sede:hover {
+      border-color: var(--dorado);
+      box-shadow: 0 16px 35px -22px rgba(158, 117, 33, .4);
+    }
+    .sede .ciudad {
+      font-size: .72rem;
+      letter-spacing: .26em;
+      text-transform: uppercase;
+      color: var(--dorado-profundo);
+      font-weight: 400;
+    }
+    .sede h3 { font-size: 1.45rem; margin: .7rem 0 .6rem; }
+    .sede p {
+      color: var(--suave);
+      font-size: .92rem;
+      flex: 1;
+    }
+    .sede .horario {
+      font-size: .8rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--suave);
+      margin: 1.2rem 0 1.4rem;
+      flex: 0;
+    }
+    .sede .maps {
+      font-size: .8rem;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      font-weight: 400;
+      color: var(--dorado-profundo);
+      border-bottom: 1px solid var(--dorado);
+      align-self: flex-start;
+      padding-bottom: .2rem;
+      transition: color .25s;
+    }
+    .sede .maps:hover { color: var(--tinta); }
+
+    /* ---------- Footer ---------- */
+    footer {
+      background: linear-gradient(180deg, #2E2612 0%, #241D0D 100%);
+      color: rgba(248, 242, 230, .7);
+      padding: 3.5rem 0 2.5rem;
+    }
+    .footer-grid {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid rgba(246, 242, 234, .12);
+    }
+    footer .logo { color: var(--marfil); }
+    .footer-redes {
+      display: flex;
+      gap: 1.6rem;
+      font-size: .8rem;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+    .footer-redes a { transition: color .25s; }
+    .footer-redes a:hover { color: var(--dorado); }
+    .footer-copy {
+      padding-top: 2rem;
+      font-size: .8rem;
+      text-align: center;
+      letter-spacing: .06em;
+    }
+
+    /* ---------- WhatsApp flotante ---------- */
+    .wa-float {
+      position: fixed;
+      bottom: 1.6rem;
+      right: 1.6rem;
+      z-index: 200;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: #25D366;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 30px -8px rgba(0, 0, 0, .35);
+      transition: transform .25s;
+    }
+    .wa-float:hover { transform: scale(1.08); }
+    .wa-float svg { width: 30px; height: 30px; fill: #fff; }
+
+    /* ---------- Animación de entrada ---------- */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: none;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      html { scroll-behavior: auto; }
+    }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 900px) {
+      .grid-3, .testi-grid { grid-template-columns: 1fr; }
+      .grid-4 { grid-template-columns: repeat(2, 1fr); }
+      .sobre-grid, .contacto-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+      .plan.destacado { order: -1; }
+      section { padding: 4rem 0; }
+      .hero { padding: 5rem 0 4.5rem; }
+
+      .nav-toggle { display: flex; }
+      .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--marfil);
+        border-bottom: 1px solid var(--linea);
+        flex-direction: column;
+        padding: 1.6rem 0 2rem;
+        gap: 1.4rem;
+        display: none;
+      }
+      .nav-links.abierto { display: flex; }
+    }
+    @media (max-width: 520px) {
+      .grid-4 { grid-template-columns: 1fr; }
+      .stat strong { font-size: 2rem; min-width: 4.5rem; }
+      form { padding: 1.8rem 1.4rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Video de fondo (fijo, visible al hacer scroll) ===== -->
+  <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="video-hero-poster.jpg" aria-hidden="true">
+    <source src="video-hero.mp4" type="video/mp4">
+  </video>
+  <div class="velo-fondo" aria-hidden="true"></div>
+
+  <!-- ===== Header ===== -->
+  <header>
+    <div class="container nav">
+      <a href="#inicio" class="logo" aria-label="Lumière Beauty Clinic — inicio">
+        <svg viewBox="0 0 360 96" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+          <defs>
+            <linearGradient id="oro" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#A87B22"/>
+              <stop offset=".45" stop-color="#F0DE9A"/>
+              <stop offset=".62" stop-color="#E3C36B"/>
+              <stop offset="1" stop-color="#9E7521"/>
+            </linearGradient>
+            <path id="chispa" d="M0,-10 C1.5,-3 3,-1.5 10,0 C3,1.5 1.5,3 0,10 C-1.5,3 -3,1.5 -10,0 C-3,-1.5 -1.5,-3 0,-10 Z"/>
+          </defs>
+          <text x="6" y="60" font-family="'Cormorant Garamond', serif" font-weight="600" font-size="62" fill="url(#oro)">Lum&#305;ere</text>
+          <use href="#chispa" x="196" y="18" fill="url(#oro)" transform-origin="196 18" transform="scale(1.15)"/>
+          <use href="#chispa" x="222" y="10" fill="url(#oro)" transform-origin="222 10" transform="scale(.65)"/>
+          <use href="#chispa" x="216" y="30" fill="url(#oro)" transform-origin="216 30" transform="scale(.45)"/>
+          <text x="8" y="88" font-family="'Jost', sans-serif" font-weight="400" font-size="15.5" letter-spacing="7" fill="url(#oro)">BEAUTY CLINIC</text>
+        </svg>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#clinica">Clínica</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#precios">Precios</a></li>
+        <li><a href="#sucursales">Sucursales</a></li>
+        <li><a href="#contacto" class="nav-cta">Agenda tu cita</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="inicio">
+      <div class="container">
+        <span class="eyebrow">Clínica de estética &amp; bienestar</span>
+        <h1>Realza tu <em>belleza natural</em></h1>
+        <p>Tratamientos faciales y corporales con tecnología de grado médico,
+           en un espacio pensado para tu serenidad. Cada plan es tan único como tú.</p>
+        <div class="hero-actions">
+          <a href="#contacto" class="btn">Agenda tu valoración</a>
+          <a href="#servicios" class="btn btn-outline">Ver servicios</a>
+        </div>
+        <div class="hero-meta">
+          <span>Xela</span>
+          <span>Huehuetenango</span>
+          <span>Guatemala</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Servicios ===== -->
+    <section id="servicios" class="seccion-blanca">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Servicios</span>
+          <h2>Tratamientos que <em>transforman</em></h2>
+          <p class="lead">Protocolos personalizados, aplicados por especialistas y con seguimiento en cada etapa.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card reveal">
+            <span class="num">01</span>
+            <h3>Faciales clínicos profesionales</h3>
+            <p>Limpieza profunda, hidratación y protocolos para manchas, acné y firmeza con tecnología de grado médico.</p>
+            <span class="precio">Desde Q395</span>
+          </article>
+          <article class="card reveal">
+            <span class="num">02</span>
+            <h3>Depilación láser</h3>
+            <p>Piel suave y libre de vello con equipos de última generación. Sesiones cómodas y resultados duraderos.</p>
+            <span class="precio">Desde Q595</span>
+          </article>
+          <article class="card reveal">
+            <span class="num">03</span>
+            <h3>Reducción de medidas</h3>
+            <p>Tratamientos corporales no invasivos para moldear la silueta, reducir grasa localizada y tonificar.</p>
+            <span class="precio">Desde Q1,850</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Clínica / Sobre ===== -->
+    <section class="sobre" id="clinica">
+      <div class="container sobre-grid">
+        <div class="sobre-texto reveal">
+          <span class="eyebrow">La clínica</span>
+          <h2>Un ritual de cuidado, <em>ciencia y calma</em></h2>
+          <p>En Lumière creemos que la belleza florece cuando la piel recibe lo que
+             realmente necesita. Por eso cada tratamiento comienza con una valoración
+             profesional y termina con un plan hecho a tu medida.</p>
+          <p>Combinamos tecnología de grado médico con un trato cálido y cercano,
+             en espacios diseñados para que cada visita sea también un momento
+             de descanso.</p>
+        </div>
+        <div class="stats">
+          <div class="stat reveal"><strong>+5</strong><span>años de experiencia cuidando la piel de nuestras clientas</span></div>
+          <div class="stat reveal"><strong>+5k</strong><span>clientas atendidas en nuestras tres sedes</span></div>
+          <div class="stat reveal"><strong>100%</strong><span>planes de tratamiento personalizados, sin fórmulas genéricas</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Productos ===== -->
+    <section id="productos" class="seccion-blanca">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Skincare coreano</span>
+          <h2>El ritual K-Beauty <em>en 4 pasos</em></h2>
+          <p class="lead">Somos distribuidores de las mejores marcas coreanas, como <strong>Lesimo</strong>, <strong>Stayve</strong> y <strong>So Base</strong>. Productos seleccionados para continuar tu tratamiento en casa.</p>
+        </div>
+        <div class="grid-4">
+          <article class="producto reveal">
+            <span class="paso">Paso 01 · Limpieza</span>
+            <h3>Gel limpiador</h3>
+            <p class="ritual">Purifica sin resecar</p>
+            <span class="precio-prod">Q275</span>
+          </article>
+          <article class="producto reveal">
+            <span class="paso">Paso 02 · Esencia</span>
+            <h3>Esencia de fermentos</h3>
+            <p class="ritual">Luminosidad inmediata</p>
+            <span class="precio-prod">Q320</span>
+          </article>
+          <article class="producto reveal">
+            <span class="paso">Paso 03 · Tratamiento</span>
+            <h3>Serum de ácido hialurónico</h3>
+            <p class="ritual">Hidratación profunda</p>
+            <span class="precio-prod">Q380</span>
+          </article>
+          <article class="producto reveal">
+            <span class="paso">Paso 04 · Protección</span>
+            <h3>Protector solar con ácido hialurónico</h3>
+            <p class="ritual">Escudo diario invisible</p>
+            <span class="precio-prod">Q275</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Testimonios ===== -->
+    <section class="testimonios" id="testimonios">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Testimonios</span>
+          <h2>Lo que dicen <em>nuestras clientas</em></h2>
+        </div>
+        <div class="testi-grid">
+          <article class="testi reveal">
+            <span class="estrellas">★★★★★</span>
+            <blockquote>“Mi piel cambió por completo. El facial clínico y el seguimiento que dan hacen toda la diferencia.”</blockquote>
+            <cite><b>María José R.</b>Quetzaltenango</cite>
+          </article>
+          <article class="testi reveal">
+            <span class="estrellas">★★★★★</span>
+            <blockquote>“La depilación láser fue mucho más cómoda de lo que esperaba. Resultados desde la segunda sesión.”</blockquote>
+            <cite><b>Andrea L.</b>Huehuetenango</cite>
+          </article>
+          <article class="testi reveal">
+            <span class="estrellas">★★★★★</span>
+            <blockquote>“Se nota que cada plan es personalizado. Me sentí acompañada durante todo mi tratamiento corporal.”</blockquote>
+            <cite><b>Lucía G.</b>Ciudad de Guatemala</cite>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Precios / Paquetes ===== -->
+    <section id="precios" class="seccion-blanca">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Precios &amp; paquetes</span>
+          <h2>Planes pensados <em>para ti</em></h2>
+          <p class="lead">Elige tu punto de partida; en tu valoración lo ajustamos a tu piel y tus metas.</p>
+        </div>
+        <div class="grid-3">
+          <article class="plan reveal">
+            <h3>Facial Signature</h3>
+            <p class="plan-sub">Rostro · 3 sesiones</p>
+            <p class="plan-precio">Q1,200</p>
+            <ul>
+              <li>Valoración personalizada</li>
+              <li>Limpieza profunda</li>
+              <li>Tratamiento a medida</li>
+              <li>Seguimiento incluido</li>
+            </ul>
+            <a class="btn btn-outline" href="https://wa.me/50248306017?text=Hola%2C%20quiero%20reservar%20el%20paquete%20Facial%20Signature%20(Q1%2C200%20%C2%B7%203%20sesiones)" target="_blank" rel="noopener">Reservar plan</a>
+          </article>
+          <article class="plan destacado reveal">
+            <span class="badge">Favorito de clientas</span>
+            <h3>Ritual Lumière</h3>
+            <p class="plan-sub">Rostro + cuerpo · 5 sesiones</p>
+            <p class="plan-precio">Q2,400</p>
+            <ul>
+              <li>Facial clínico</li>
+              <li>Sesión corporal</li>
+              <li>Producto de regalo</li>
+              <li>Prioridad de agenda</li>
+            </ul>
+            <a class="btn btn-gold" href="https://wa.me/50248306017?text=Hola%2C%20quiero%20reservar%20el%20paquete%20Ritual%20Lumi%C3%A8re%20(Q2%2C400%20%C2%B7%205%20sesiones)" target="_blank" rel="noopener">Reservar plan</a>
+          </article>
+          <article class="plan reveal">
+            <h3>Silueta</h3>
+            <p class="plan-sub">Cuerpo · 12 sesiones</p>
+            <p class="plan-precio">Q1,850</p>
+            <ul>
+              <li>Diagnóstico corporal</li>
+              <li>Reducción de medidas</li>
+              <li>Tonificación</li>
+              <li>Plan de mantenimiento</li>
+            </ul>
+            <a class="btn btn-outline" href="https://wa.me/50248306017?text=Hola%2C%20quiero%20reservar%20el%20paquete%20Silueta%20(Q1%2C850%20%C2%B7%2012%20sesiones)" target="_blank" rel="noopener">Reservar plan</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contacto ===== -->
+    <section class="contacto" id="contacto">
+      <div class="container contacto-grid">
+        <div class="reveal">
+          <span class="eyebrow">Contacto</span>
+          <h2>Agenda tu <em>valoración</em></h2>
+          <p class="lead">Cuéntanos qué tratamiento te interesa y te escribimos por WhatsApp para coordinar tu cita.</p>
+          <div style="margin-top:2rem;">
+            <div class="dato">
+              <span class="dato-label">WhatsApp</span>
+              <p><a href="https://wa.me/50248306017" target="_blank" rel="noopener">+502 4830 6017</a></p>
+            </div>
+            <div class="dato">
+              <span class="dato-label">Horario</span>
+              <p>Lunes a Sábado · 8:00 – 18:00</p>
+            </div>
+            <div class="dato">
+              <span class="dato-label">Sedes</span>
+              <p>Xela · Huehuetenango · Guatemala</p>
+            </div>
+          </div>
+        </div>
+        <form id="formCita" class="reveal">
+          <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+          </div>
+          <div class="campo">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="Ej. 5555 5555" required>
+          </div>
+          <div class="campo">
+            <label for="tratamiento">Tratamiento de interés</label>
+            <select id="tratamiento" name="tratamiento" required>
+              <option value="" disabled selected>Selecciona una opción</option>
+              <option>Facial clínico profesional</option>
+              <option>Depilación láser</option>
+              <option>Reducción de medidas</option>
+              <option>Paquete Facial Signature</option>
+              <option>Paquete Ritual Lumière</option>
+              <option>Paquete Silueta</option>
+              <option>Productos K-Beauty</option>
+              <option>Aún no lo sé, quiero una valoración</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-gold">Enviar por WhatsApp</button>
+          <p class="form-nota">Al enviar se abrirá WhatsApp con tu mensaje listo. Sin compromiso.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== Sucursales ===== -->
+    <section id="sucursales" class="seccion-blanca">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Sucursales</span>
+          <h2>Cerca <em>de ti</em></h2>
+        </div>
+        <div class="grid-3">
+          <article class="sede reveal">
+            <span class="ciudad">Quetzaltenango</span>
+            <h3>Torre Pradera Xela</h3>
+            <p>4to Nivel, Torre Pradera Xela.</p>
+            <p class="horario">Lun – Sáb · 8:00 – 18:00</p>
+            <a class="maps" href="https://www.google.com/maps/search/?api=1&amp;query=14.8509436,-91.5354877" target="_blank" rel="noopener">Ver en Google Maps</a>
+          </article>
+          <article class="sede reveal">
+            <span class="ciudad">Huehuetenango</span>
+            <h3>Paseo Lucía</h3>
+            <p>2do Nivel, Paseo Lucía, zona 5. A un costado del IGSS.</p>
+            <p class="horario">Lun – Sáb · 8:00 – 18:00</p>
+            <a class="maps" href="https://maps.app.goo.gl/eBMYYAfW6CaNsFmg9" target="_blank" rel="noopener">Ver en Google Maps</a>
+          </article>
+          <article class="sede reveal">
+            <span class="ciudad">Guatemala</span>
+            <h3>Distrito Vilaflor</h3>
+            <p>4to Nivel, Clínica 434, Distrito Vilaflor, Km 16.5 CAES.</p>
+            <p class="horario">Lun – Sáb · 8:00 – 18:00</p>
+            <a class="maps" href="https://www.google.com/maps/search/?api=1&amp;query=14.54263084,-90.45266216" target="_blank" rel="noopener">Ver en Google Maps</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <a href="#inicio" class="logo" aria-label="Lumière Beauty Clinic — inicio">
+          <svg viewBox="0 0 360 96" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+            <text x="6" y="60" font-family="'Cormorant Garamond', serif" font-weight="600" font-size="62" fill="url(#oro)">Lum&#305;ere</text>
+            <use href="#chispa" x="196" y="18" fill="url(#oro)" transform-origin="196 18" transform="scale(1.15)"/>
+            <use href="#chispa" x="222" y="10" fill="url(#oro)" transform-origin="222 10" transform="scale(.65)"/>
+            <use href="#chispa" x="216" y="30" fill="url(#oro)" transform-origin="216 30" transform="scale(.45)"/>
+            <text x="8" y="88" font-family="'Jost', sans-serif" font-weight="400" font-size="15.5" letter-spacing="7" fill="url(#oro)">BEAUTY CLINIC</text>
+          </svg>
+        </a>
+        <div class="footer-redes">
+          <a href="https://www.instagram.com/lumiere_gt/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.facebook.com/lumierethebeautyclinic" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+      <p class="footer-copy">© <span id="anio"></span> Lumière Beauty Clinic · Xela · Huehuetenango · Guatemala</p>
+    </div>
+  </footer>
+
+  <!-- ===== WhatsApp flotante ===== -->
+  <a class="wa-float" href="https://wa.me/50248306017?text=Hola%2C%20quiero%20agendar%20una%20valoraci%C3%B3n%20en%20Lumi%C3%A8re%20Beauty%20Clinic" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16.04 4c-6.6 0-11.96 5.33-11.96 11.9 0 2.1.56 4.14 1.62 5.94L4 28l6.32-1.65a12 12 0 0 0 5.71 1.45h.01c6.6 0 11.96-5.33 11.96-11.9C28 9.33 22.64 4 16.04 4zm0 21.77h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.75.98 1-3.64-.24-.37a9.83 9.83 0 0 1-1.52-5.25c0-5.45 4.46-9.88 9.93-9.88a9.9 9.9 0 0 1 9.92 9.9c0 5.44-4.46 9.85-9.93 9.85zm5.45-7.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+  </a>
+
+  <script>
+    // Menú móvil
+    const toggle = document.getElementById('navToggle');
+    const links = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      const abierto = links.classList.toggle('abierto');
+      toggle.setAttribute('aria-expanded', abierto);
+    });
+    links.querySelectorAll('a').forEach(a =>
+      a.addEventListener('click', () => {
+        links.classList.remove('abierto');
+        toggle.setAttribute('aria-expanded', 'false');
+      })
+    );
+
+    // Formulario → WhatsApp con mensaje prellenado
+    document.getElementById('formCita').addEventListener('submit', e => {
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const telefono = document.getElementById('telefono').value.trim();
+      const tratamiento = document.getElementById('tratamiento').value;
+      const mensaje =
+        `Hola, soy ${nombre}. Me interesa: ${tratamiento}. ` +
+        `Mi teléfono es ${telefono}. ¿Podemos agendar una valoración?`;
+      window.open(`https://wa.me/50248306017?text=${encodeURIComponent(mensaje)}`, '_blank');
+    });
+
+    // Año dinámico
+    document.getElementById('anio').textContent = new Date().getFullYear();
+
+    // Animación de entrada al hacer scroll
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
